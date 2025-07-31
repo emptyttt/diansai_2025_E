@@ -1,0 +1,3786 @@
+[
+    {
+        "directory": "project/user/src",
+        "file": "project/user/src/main.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "project/user/src/main.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/project/user/src/main.o"
+        ]
+    },
+    {
+        "directory": "project/user/src",
+        "file": "project/user/src/isr.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "project/user/src/isr.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/project/user/src/isr.o"
+        ]
+    },
+    {
+        "directory": "project/user/inc",
+        "file": "project/user/inc/isr.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "project/user/inc/isr.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/project/user/inc/isr.o"
+        ]
+    },
+    {
+        "directory": "project/code",
+        "file": "project/code/新建文本文档.txt",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "project/code/新建文本文档.txt",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/project/code/新建文本文档.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_clock.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_clock.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_clock.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_clock.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_clock.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_clock.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_debug.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_debug.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_debug.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_debug.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_debug.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_debug.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_fifo.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_fifo.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_fifo.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_fifo.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_fifo.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_fifo.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_font.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_font.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_font.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_font.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_font.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_font.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_function.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_function.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_function.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_function.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_function.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_function.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_headfile.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_headfile.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_headfile.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_interrupt.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_interrupt.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_interrupt.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_interrupt.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_interrupt.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_interrupt.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_typedef.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_typedef.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_typedef.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_components",
+        "file": "libraries/zf_components/seekfree_assistant.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_components/seekfree_assistant.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_components/seekfree_assistant.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_components",
+        "file": "libraries/zf_components/seekfree_assistant.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_components/seekfree_assistant.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_components/seekfree_assistant.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_components",
+        "file": "libraries/zf_components/seekfree_assistant_interface.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_components/seekfree_assistant_interface.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_components/seekfree_assistant_interface.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_components",
+        "file": "libraries/zf_components/seekfree_assistant_interface.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_components/seekfree_assistant_interface.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_components/seekfree_assistant_interface.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_adc.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_adc.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_adc.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_adc.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_adc.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_adc.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_delay.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_delay.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_delay.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_delay.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_delay.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_delay.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_exti.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_exti.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_exti.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_exti.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_exti.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_exti.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_gpio.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_gpio.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_gpio.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_gpio.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_gpio.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_gpio.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_pit.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_pit.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_pit.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_pit.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_pit.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_pit.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_pwm.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_pwm.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_pwm.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_pwm.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_pwm.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_pwm.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_soft_iic.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_soft_iic.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_soft_iic.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_soft_iic.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_soft_iic.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_soft_iic.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_spi.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_spi.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_spi.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_spi.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_spi.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_spi.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_timer.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_timer.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_timer.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_timer.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_timer.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_timer.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_uart.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_uart.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_uart.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_uart.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_flash.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_flash.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_flash.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_flash.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_flash.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_flash.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_absolute_encoder.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_absolute_encoder.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_absolute_encoder.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_absolute_encoder.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_absolute_encoder.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_absolute_encoder.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_config.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_config.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_config.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_config.lib",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_config.lib",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_config.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_dl1a.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_dl1a.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_dl1a.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_dl1a.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_dl1a.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_dl1a.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_dl1b.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_dl1b.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_dl1b.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_dl1b.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_dl1b.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_dl1b.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_imu660ra.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_imu660ra.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_imu660ra.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_imu660ra.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_imu660ra.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_imu660ra.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_imu660rb.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_imu660rb.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_imu660rb.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_imu660rb.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_imu660rb.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_imu660rb.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_imu963ra.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_imu963ra.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_imu963ra.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_imu963ra.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_imu963ra.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_imu963ra.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_ips114.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_ips114.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_ips114.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_ips114.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_ips114.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_ips114.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_ips200.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_ips200.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_ips200.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_ips200.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_ips200.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_ips200.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_ips200pro.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_ips200pro.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_ips200pro.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_tft180.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_tft180.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_tft180.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_tft180.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_tft180.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_tft180.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_tsl1401.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_tsl1401.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_tsl1401.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_ips200pro.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_ips200pro.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_ips200pro.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_tsl1401.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_tsl1401.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_tsl1401.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_type.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_type.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_type.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_type.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_type.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_type.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_wifi_spi.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_wifi_spi.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_wifi_spi.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_wifi_spi.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_wifi_spi.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_wifi_spi.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_wifi_uart.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_wifi_uart.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_wifi_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_wifi_uart.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_wifi_uart.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_wifi_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_wireless_uart.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_wireless_uart.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_wireless_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_wireless_uart.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_wireless_uart.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_wireless_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/doc",
+        "file": "libraries/doc/version.txt",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/doc/version.txt",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/doc/version.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti_config",
+        "file": "libraries/sdk/ti_config/startup_mspm0g350x_uvision.s",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti_config/startup_mspm0g350x_uvision.s",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti_config/startup_mspm0g350x_uvision.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti_config",
+        "file": "libraries/sdk/ti_config/ti_msp_dl_config.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti_config/ti_msp_dl_config.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti_config/ti_msp_dl_config.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti_config",
+        "file": "libraries/sdk/ti_config/ti_msp_dl_config.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti_config/ti_msp_dl_config.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti_config/ti_msp_dl_config.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_adc12.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_adc12.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_adc12.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_aes.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_aes.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_aes.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_aesadv.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_aesadv.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_aesadv.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_common.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_common.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_common.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_comp.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_comp.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_comp.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_crc.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_crc.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_crc.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_crcp.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_crcp.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_crcp.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_dac12.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_dac12.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_dac12.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_dma.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_dma.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_dma.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_flashctl.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_flashctl.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_flashctl.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_gpamp.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_gpamp.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_gpamp.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_gpio.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_gpio.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_gpio.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_i2c.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_i2c.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_i2c.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_iwdt.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_iwdt.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_iwdt.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_keystorectl.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_keystorectl.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_keystorectl.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_lcd.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_lcd.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_lcd.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_lfss.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_lfss.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_lfss.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_mathacl.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_mathacl.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_mathacl.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_mcan.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_mcan.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_mcan.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_opa.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_opa.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_opa.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_rtc.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_rtc.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_rtc.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_rtc_a.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_rtc_a.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_rtc_a.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_rtc_b.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_rtc_b.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_rtc_b.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_rtc_common.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_rtc_common.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_rtc_common.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_scratchpad.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_scratchpad.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_scratchpad.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_spi.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_spi.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_spi.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_tamperio.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_tamperio.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_tamperio.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_timer.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_timer.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_timer.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_timera.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_timera.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_timera.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_timerg.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_timerg.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_timerg.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_trng.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_trng.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_trng.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_uart.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_uart.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_vref.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_vref.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_vref.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_wwdt.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_wwdt.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_wwdt.o"
+        ]
+    },
+    {
+        "directory": "project/user/src",
+        "file": "project/user/src/main.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "project/user/src/main.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/project/user/src/main.o"
+        ]
+    },
+    {
+        "directory": "project/user/src",
+        "file": "project/user/src/isr.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "project/user/src/isr.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/project/user/src/isr.o"
+        ]
+    },
+    {
+        "directory": "project/user/inc",
+        "file": "project/user/inc/isr.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "project/user/inc/isr.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/project/user/inc/isr.o"
+        ]
+    },
+    {
+        "directory": "project/code",
+        "file": "project/code/新建文本文档.txt",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "project/code/新建文本文档.txt",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/project/code/新建文本文档.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_clock.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_clock.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_clock.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_clock.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_clock.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_clock.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_debug.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_debug.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_debug.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_debug.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_debug.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_debug.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_fifo.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_fifo.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_fifo.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_fifo.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_fifo.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_fifo.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_font.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_font.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_font.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_font.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_font.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_font.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_function.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_function.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_function.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_function.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_function.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_function.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_headfile.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_headfile.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_headfile.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_interrupt.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_interrupt.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_interrupt.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_interrupt.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_interrupt.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_interrupt.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_typedef.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_typedef.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_typedef.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_components",
+        "file": "libraries/zf_components/seekfree_assistant.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_components/seekfree_assistant.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_components/seekfree_assistant.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_components",
+        "file": "libraries/zf_components/seekfree_assistant.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_components/seekfree_assistant.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_components/seekfree_assistant.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_components",
+        "file": "libraries/zf_components/seekfree_assistant_interface.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_components/seekfree_assistant_interface.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_components/seekfree_assistant_interface.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_components",
+        "file": "libraries/zf_components/seekfree_assistant_interface.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_components/seekfree_assistant_interface.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_components/seekfree_assistant_interface.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_adc.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_adc.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_adc.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_adc.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_adc.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_adc.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_delay.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_delay.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_delay.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_delay.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_delay.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_delay.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_exti.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_exti.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_exti.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_exti.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_exti.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_exti.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_gpio.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_gpio.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_gpio.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_gpio.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_gpio.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_gpio.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_pit.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_pit.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_pit.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_pit.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_pit.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_pit.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_pwm.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_pwm.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_pwm.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_pwm.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_pwm.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_pwm.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_soft_iic.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_soft_iic.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_soft_iic.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_soft_iic.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_soft_iic.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_soft_iic.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_spi.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_spi.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_spi.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_spi.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_spi.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_spi.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_timer.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_timer.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_timer.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_timer.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_timer.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_timer.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_uart.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_uart.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_uart.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_uart.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_flash.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_flash.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_flash.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_flash.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_flash.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_flash.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_absolute_encoder.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_absolute_encoder.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_absolute_encoder.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_absolute_encoder.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_absolute_encoder.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_absolute_encoder.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_config.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_config.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_config.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_config.lib",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_config.lib",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_config.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_dl1a.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_dl1a.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_dl1a.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_dl1a.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_dl1a.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_dl1a.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_dl1b.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_dl1b.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_dl1b.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_dl1b.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_dl1b.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_dl1b.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_imu660ra.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_imu660ra.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_imu660ra.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_imu660ra.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_imu660ra.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_imu660ra.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_imu660rb.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_imu660rb.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_imu660rb.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_imu660rb.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_imu660rb.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_imu660rb.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_imu963ra.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_imu963ra.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_imu963ra.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_imu963ra.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_imu963ra.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_imu963ra.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_ips114.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_ips114.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_ips114.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_ips114.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_ips114.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_ips114.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_ips200.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_ips200.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_ips200.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_ips200.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_ips200.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_ips200.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_ips200pro.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_ips200pro.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_ips200pro.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_tft180.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_tft180.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_tft180.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_tft180.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_tft180.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_tft180.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_tsl1401.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_tsl1401.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_tsl1401.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_ips200pro.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_ips200pro.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_ips200pro.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_tsl1401.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_tsl1401.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_tsl1401.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_type.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_type.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_type.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_type.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_type.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_type.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_wifi_spi.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_wifi_spi.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_wifi_spi.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_wifi_spi.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_wifi_spi.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_wifi_spi.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_wifi_uart.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_wifi_uart.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_wifi_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_wifi_uart.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_wifi_uart.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_wifi_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_wireless_uart.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_wireless_uart.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_wireless_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_wireless_uart.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_wireless_uart.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_wireless_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/doc",
+        "file": "libraries/doc/version.txt",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/doc/version.txt",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/doc/version.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti_config",
+        "file": "libraries/sdk/ti_config/startup_mspm0g350x_uvision.s",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti_config/startup_mspm0g350x_uvision.s",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti_config/startup_mspm0g350x_uvision.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti_config",
+        "file": "libraries/sdk/ti_config/ti_msp_dl_config.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti_config/ti_msp_dl_config.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti_config/ti_msp_dl_config.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti_config",
+        "file": "libraries/sdk/ti_config/ti_msp_dl_config.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti_config/ti_msp_dl_config.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti_config/ti_msp_dl_config.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_adc12.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_adc12.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_adc12.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_aes.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_aes.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_aes.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_aesadv.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_aesadv.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_aesadv.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_common.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_common.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_common.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_comp.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_comp.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_comp.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_crc.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_crc.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_crc.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_crcp.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_crcp.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_crcp.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_dac12.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_dac12.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_dac12.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_dma.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_dma.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_dma.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_flashctl.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_flashctl.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_flashctl.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_gpamp.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_gpamp.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_gpamp.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_gpio.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_gpio.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_gpio.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_i2c.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_i2c.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_i2c.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_iwdt.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_iwdt.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_iwdt.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_keystorectl.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_keystorectl.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_keystorectl.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_lcd.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_lcd.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_lcd.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_lfss.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_lfss.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_lfss.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_mathacl.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_mathacl.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_mathacl.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_mcan.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_mcan.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_mcan.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_opa.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_opa.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_opa.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_rtc.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_rtc.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_rtc.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_rtc_a.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_rtc_a.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_rtc_a.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_rtc_b.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_rtc_b.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_rtc_b.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_rtc_common.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_rtc_common.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_rtc_common.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_scratchpad.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_scratchpad.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_scratchpad.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_spi.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_spi.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_spi.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_tamperio.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_tamperio.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_tamperio.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_timer.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_timer.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_timer.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_timera.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_timera.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_timera.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_timerg.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_timerg.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_timerg.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_trng.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_trng.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_trng.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_uart.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_uart.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_vref.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_vref.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_vref.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_wwdt.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_wwdt.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_wwdt.o"
+        ]
+    },
+    {
+        "directory": "project/user/src",
+        "file": "project/user/src/main.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "project/user/src/main.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/project/user/src/main.o"
+        ]
+    },
+    {
+        "directory": "project/user/src",
+        "file": "project/user/src/isr.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "project/user/src/isr.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/project/user/src/isr.o"
+        ]
+    },
+    {
+        "directory": "project/user/inc",
+        "file": "project/user/inc/isr.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "project/user/inc/isr.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/project/user/inc/isr.o"
+        ]
+    },
+    {
+        "directory": "project/code",
+        "file": "project/code/新建文本文档.txt",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "project/code/新建文本文档.txt",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/project/code/新建文本文档.o"
+        ]
+    },
+    {
+        "directory": "project/code",
+        "file": "project/code/Servo.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "project/code/Servo.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/project/code/Servo.o"
+        ]
+    },
+    {
+        "directory": "project/code",
+        "file": "project/code/Servo.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "project/code/Servo.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/project/code/Servo.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_clock.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_clock.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_clock.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_clock.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_clock.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_clock.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_debug.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_debug.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_debug.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_debug.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_debug.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_debug.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_fifo.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_fifo.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_fifo.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_fifo.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_fifo.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_fifo.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_font.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_font.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_font.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_font.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_font.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_font.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_function.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_function.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_function.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_function.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_function.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_function.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_headfile.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_headfile.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_headfile.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_interrupt.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_interrupt.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_interrupt.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_interrupt.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_interrupt.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_interrupt.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_common",
+        "file": "libraries/zf_common/zf_common_typedef.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_common/zf_common_typedef.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_common/zf_common_typedef.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_components",
+        "file": "libraries/zf_components/seekfree_assistant.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_components/seekfree_assistant.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_components/seekfree_assistant.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_components",
+        "file": "libraries/zf_components/seekfree_assistant.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_components/seekfree_assistant.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_components/seekfree_assistant.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_components",
+        "file": "libraries/zf_components/seekfree_assistant_interface.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_components/seekfree_assistant_interface.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_components/seekfree_assistant_interface.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_components",
+        "file": "libraries/zf_components/seekfree_assistant_interface.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_components/seekfree_assistant_interface.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_components/seekfree_assistant_interface.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_adc.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_adc.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_adc.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_adc.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_adc.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_adc.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_delay.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_delay.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_delay.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_delay.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_delay.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_delay.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_exti.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_exti.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_exti.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_exti.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_exti.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_exti.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_gpio.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_gpio.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_gpio.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_gpio.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_gpio.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_gpio.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_pit.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_pit.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_pit.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_pit.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_pit.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_pit.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_pwm.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_pwm.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_pwm.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_pwm.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_pwm.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_pwm.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_soft_iic.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_soft_iic.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_soft_iic.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_soft_iic.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_soft_iic.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_soft_iic.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_spi.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_spi.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_spi.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_spi.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_spi.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_spi.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_timer.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_timer.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_timer.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_timer.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_timer.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_timer.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_uart.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_uart.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_uart.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_uart.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_flash.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_flash.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_flash.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_driver",
+        "file": "libraries/zf_driver/zf_driver_flash.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_driver/zf_driver_flash.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_driver/zf_driver_flash.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_absolute_encoder.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_absolute_encoder.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_absolute_encoder.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_absolute_encoder.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_absolute_encoder.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_absolute_encoder.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_config.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_config.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_config.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_config.lib",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_config.lib",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_config.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_dl1a.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_dl1a.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_dl1a.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_dl1a.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_dl1a.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_dl1a.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_dl1b.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_dl1b.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_dl1b.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_dl1b.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_dl1b.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_dl1b.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_imu660ra.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_imu660ra.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_imu660ra.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_imu660ra.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_imu660ra.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_imu660ra.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_imu660rb.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_imu660rb.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_imu660rb.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_imu660rb.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_imu660rb.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_imu660rb.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_imu963ra.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_imu963ra.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_imu963ra.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_imu963ra.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_imu963ra.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_imu963ra.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_ips114.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_ips114.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_ips114.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_ips114.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_ips114.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_ips114.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_ips200.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_ips200.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_ips200.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_ips200.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_ips200.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_ips200.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_ips200pro.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_ips200pro.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_ips200pro.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_tft180.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_tft180.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_tft180.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_tft180.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_tft180.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_tft180.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_tsl1401.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_tsl1401.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_tsl1401.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_ips200pro.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_ips200pro.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_ips200pro.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_tsl1401.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_tsl1401.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_tsl1401.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_type.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_type.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_type.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_type.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_type.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_type.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_wifi_spi.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_wifi_spi.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_wifi_spi.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_wifi_spi.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_wifi_spi.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_wifi_spi.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_wifi_uart.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_wifi_uart.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_wifi_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_wifi_uart.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_wifi_uart.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_wifi_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_wireless_uart.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_wireless_uart.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_wireless_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/zf_device",
+        "file": "libraries/zf_device/zf_device_wireless_uart.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/zf_device/zf_device_wireless_uart.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/zf_device/zf_device_wireless_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/doc",
+        "file": "libraries/doc/version.txt",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/doc/version.txt",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/doc/version.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti_config",
+        "file": "libraries/sdk/ti_config/startup_mspm0g350x_uvision.s",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti_config/startup_mspm0g350x_uvision.s",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti_config/startup_mspm0g350x_uvision.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti_config",
+        "file": "libraries/sdk/ti_config/ti_msp_dl_config.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti_config/ti_msp_dl_config.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti_config/ti_msp_dl_config.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti_config",
+        "file": "libraries/sdk/ti_config/ti_msp_dl_config.h",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti_config/ti_msp_dl_config.h",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti_config/ti_msp_dl_config.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_adc12.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_adc12.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_adc12.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_aes.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_aes.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_aes.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_aesadv.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_aesadv.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_aesadv.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_common.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_common.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_common.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_comp.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_comp.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_comp.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_crc.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_crc.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_crc.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_crcp.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_crcp.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_crcp.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_dac12.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_dac12.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_dac12.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_dma.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_dma.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_dma.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_flashctl.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_flashctl.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_flashctl.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_gpamp.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_gpamp.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_gpamp.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_gpio.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_gpio.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_gpio.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_i2c.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_i2c.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_i2c.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_iwdt.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_iwdt.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_iwdt.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_keystorectl.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_keystorectl.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_keystorectl.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_lcd.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_lcd.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_lcd.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_lfss.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_lfss.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_lfss.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_mathacl.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_mathacl.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_mathacl.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_mcan.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_mcan.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_mcan.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_opa.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_opa.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_opa.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_rtc.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_rtc.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_rtc.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_rtc_a.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_rtc_a.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_rtc_a.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_rtc_b.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_rtc_b.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_rtc_b.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_rtc_common.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_rtc_common.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_rtc_common.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_scratchpad.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_scratchpad.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_scratchpad.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_spi.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_spi.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_spi.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_tamperio.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_tamperio.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_tamperio.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_timer.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_timer.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_timer.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_timera.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_timera.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_timera.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_timerg.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_timerg.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_timerg.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_trng.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_trng.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_trng.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_uart.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_uart.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_uart.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_vref.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_vref.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_vref.o"
+        ]
+    },
+    {
+        "directory": "libraries/sdk/ti/driverlib",
+        "file": "libraries/sdk/ti/driverlib/dl_wwdt.c",
+        "arguments": [
+            "D:/Program Files/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "-c",
+            "libraries/sdk/ti/driverlib/dl_wwdt.c",
+            "-o",
+            "build/SeekFree_MSPM0G3507_Device_Library/libraries/sdk/ti/driverlib/dl_wwdt.o"
+        ]
+    }
+]

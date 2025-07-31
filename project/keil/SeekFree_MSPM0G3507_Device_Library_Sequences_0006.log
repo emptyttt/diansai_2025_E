@@ -1,0 +1,1554 @@
+/*
+ *  CMSIS Pack Debug Access Sequence Log
+ *  File        : D:\Downloads\MSPM0G3507_Library-master\MSPM0G3507_Library-master\diansai\project\keil\SeekFree_MSPM0G3507_Device_Library_Sequences_0006.log
+ *  Created     : 17:41:25 (31/07/2025)
+ *  Device      : MSPM0G3507
+ *  PDSC File   : D:\Program Files\Keil_v5\Packs\TexasInstruments\MSPM0G1X0X_G3X0X_DFP\1.3.1\TexasInstruments.MSPM0G1X0X_G3X0X_DFP.pdsc
+ *
+ */
+
+[17:41:25.844]  **********  Sequence "DebugPortSetup"  (Context="Connect", Pname="", info="")
+[17:41:25.844]  
+[17:41:25.844]  <debugvars>
+[17:41:25.855]    // Pre-defined
+[17:41:25.859]    __protocol=0x00010002      (Protocol="SWD", SWJ-DP="True")
+[17:41:25.859]    __connection=0x00000202    (Connection Type="Flash", Reset Type="System Reset")
+[17:41:25.860]    __dp=0x00000000
+[17:41:25.860]    __ap=0x00000000
+[17:41:25.860]    __traceout=0x00000000      (Trace Disabled)
+[17:41:25.860]    __errorcontrol=0x00000000  (Skip Errors="False")
+[17:41:25.860]    __FlashAddr=0x00000000
+[17:41:25.861]    __FlashLen=0x00000000
+[17:41:25.861]    __FlashArg=0x00000000
+[17:41:25.861]    __FlashOp=0x00000000
+[17:41:25.861]    __Result=0x00000000
+[17:41:25.861]  </debugvars>
+[17:41:25.861]  
+[17:41:25.862]  <sequence name="DebugPortSetup" Pname="" disable="false" info="">
+[17:41:25.862]    <block atomic="false" info="">
+[17:41:25.862]      __var isSWJ      = ((__protocol & 0x00010000) != 0);
+[17:41:25.863]        // -> [isSWJ <= 0x00000001]
+[17:41:25.863]      __var hasDormant = __protocol & 0x00020000;
+[17:41:25.863]        // -> [hasDormant <= 0x00000000]
+[17:41:25.863]      __var protType   = __protocol & 0x0000FFFF;
+[17:41:25.863]        // -> [protType <= 0x00000002]
+[17:41:25.863]    </block>
+[17:41:25.864]    <control if="protType == 1" while="" timeout="0" info="">
+[17:41:25.864]      // if-block "protType == 1"
+[17:41:25.864]        // =>  FALSE
+[17:41:25.864]      // skip if-block "protType == 1"
+[17:41:25.864]    </control>
+[17:41:25.864]    <control if="protType == 2" while="" timeout="0" info="">
+[17:41:25.864]      // if-block "protType == 2"
+[17:41:25.864]        // =>  TRUE
+[17:41:25.864]      <control if="isSWJ" while="" timeout="0" info="">
+[17:41:25.864]        // if-block "isSWJ"
+[17:41:25.864]          // =>  TRUE
+[17:41:25.864]        <control if="hasDormant" while="" timeout="0" info="">
+[17:41:25.864]          // if-block "hasDormant"
+[17:41:25.864]            // =>  FALSE
+[17:41:25.864]          // skip if-block "hasDormant"
+[17:41:25.864]        </control>
+[17:41:25.864]        <control if="!hasDormant" while="" timeout="0" info="">
+[17:41:25.864]          // if-block "!hasDormant"
+[17:41:25.864]            // =>  TRUE
+[17:41:25.864]          <block atomic="false" info="">
+[17:41:25.864]            DAP_SWJ_Sequence(51, 0x0007FFFFFFFFFFFF); //lets put the JTAG line in a reset state
+[17:41:25.867]              // -> [DAP_SWJ_Sequence(51, 0x0007FFFFFFFFFFFF)]
+[17:41:25.867]            DAP_SWJ_Sequence(16,0xE73C); //SWD to JTAG, this is to ensure the state machine is initialized
+[17:41:25.867]              // -> [DAP_SWJ_Sequence(16, 0x000000000000E73C)]
+[17:41:25.867]            DAP_SWJ_Sequence(51, 0x0007FFFFFFFFFFFF); //Put it back in reset
+[17:41:25.867]              // -> [DAP_SWJ_Sequence(51, 0x0007FFFFFFFFFFFF)]
+[17:41:25.867]            DAP_SWJ_Sequence(16, 0xE79E); //JTAG to SWD switch
+[17:41:25.867]              // -> [DAP_SWJ_Sequence(16, 0x000000000000E79E)]
+[17:41:25.867]            DAP_SWJ_Sequence(51, 0x0007FFFFFFFFFFFF);  //Ensure the switch is successful 
+[17:41:25.877]              // -> [DAP_SWJ_Sequence(51, 0x0007FFFFFFFFFFFF)]
+[17:41:25.877]            DAP_SWJ_Sequence(7,  0x00); //Give the line some time to initialize
+[17:41:25.879]              // -> [DAP_SWJ_Sequence(7, 0x0000000000000000)]
+[17:41:25.879]          </block>
+[17:41:25.879]          // end if-block "!hasDormant"
+[17:41:25.879]        </control>
+[17:41:25.879]        // end if-block "isSWJ"
+[17:41:25.879]      </control>
+[17:41:25.879]      <control if="!isSWJ" while="" timeout="0" info="">
+[17:41:25.879]        // if-block "!isSWJ"
+[17:41:25.879]          // =>  FALSE
+[17:41:25.879]        // skip if-block "!isSWJ"
+[17:41:25.879]      </control>
+[17:41:25.879]      <block atomic="false" info="">
+[17:41:25.879]        ReadDP(0x0);
+[17:41:25.882]          // -> [ReadDP(0x00000000) => 0x6BA02477]   (__dp=0x00000000)
+[17:41:25.882]      </block>
+[17:41:25.882]      // end if-block "protType == 2"
+[17:41:25.882]    </control>
+[17:41:25.882]  </sequence>
+[17:41:25.884]  
+[17:41:25.888]  **********  Sequence "DebugPortStart"  (Context="Connect", Pname="", info="")
+[17:41:25.888]  
+[17:41:25.888]  <debugvars>
+[17:41:25.888]    // Pre-defined
+[17:41:25.888]    __protocol=0x00010002      (Protocol="SWD", SWJ-DP="True")
+[17:41:25.888]    __connection=0x00000202    (Connection Type="Flash", Reset Type="System Reset")
+[17:41:25.888]    __dp=0x00000000
+[17:41:25.888]    __ap=0x00000000
+[17:41:25.888]    __traceout=0x00000000      (Trace Disabled)
+[17:41:25.888]    __errorcontrol=0x00000000  (Skip Errors="False")
+[17:41:25.888]    __FlashAddr=0x00000000
+[17:41:25.888]    __FlashLen=0x00000000
+[17:41:25.888]    __FlashArg=0x00000000
+[17:41:25.888]    __FlashOp=0x00000000
+[17:41:25.888]    __Result=0x00000000
+[17:41:25.888]  </debugvars>
+[17:41:25.888]  
+[17:41:25.888]  <sequence name="DebugPortStart" Pname="" disable="false" info="">
+[17:41:25.888]    <block atomic="false" info="">
+[17:41:25.888]      __var SW_DP_ABORT       = 0x0;
+[17:41:25.888]        // -> [SW_DP_ABORT <= 0x00000000]
+[17:41:25.888]      __var DP_CTRL_STAT      = 0x4;
+[17:41:25.888]        // -> [DP_CTRL_STAT <= 0x00000004]
+[17:41:25.892]      __var DP_SELECT         = 0x8;
+[17:41:25.892]        // -> [DP_SELECT <= 0x00000008]
+[17:41:25.892]      __var powered_down      = 0;
+[17:41:25.892]        // -> [powered_down <= 0x00000000]
+[17:41:25.892]      WriteDP(DP_SELECT, 0x00000000);
+[17:41:25.894]        // -> [WriteDP(0x00000008, 0x00000000)]   (__dp=0x00000000)
+[17:41:25.894]      powered_down = ((ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000);
+[17:41:25.894]        // -> [ReadDP(0x00000004) => 0x00000040]   (__dp=0x00000000)
+[17:41:25.894]        // -> [powered_down <= 0x00000001]
+[17:41:25.894]    </block>
+[17:41:25.894]    <control if="powered_down" while="" timeout="0" info="">
+[17:41:25.894]      // if-block "powered_down"
+[17:41:25.894]        // =>  TRUE
+[17:41:25.898]      <block atomic="false" info="">
+[17:41:25.898]        Message(0, "Debug/System power-up request sent");
+[17:41:25.899]        WriteDP(DP_CTRL_STAT, 0x50000000);
+[17:41:25.901]          // -> [WriteDP(0x00000004, 0x50000000)]   (__dp=0x00000000)
+[17:41:25.901]      </block>
+[17:41:25.901]      <control if="" while="(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000" timeout="1000000" info="">
+[17:41:25.901]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.901]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.901]        // while-condition  =>  TRUE
+[17:41:25.901]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.901]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.901]        // while-condition  =>  TRUE
+[17:41:25.901]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.909]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.909]        // while-condition  =>  TRUE
+[17:41:25.909]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.909]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.909]        // while-condition  =>  TRUE
+[17:41:25.909]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.909]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.909]        // while-condition  =>  TRUE
+[17:41:25.909]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.909]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.917]        // while-condition  =>  TRUE
+[17:41:25.917]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.918]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.918]        // while-condition  =>  TRUE
+[17:41:25.918]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.918]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.918]        // while-condition  =>  TRUE
+[17:41:25.918]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.925]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.925]        // while-condition  =>  TRUE
+[17:41:25.925]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.925]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.925]        // while-condition  =>  TRUE
+[17:41:25.925]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.925]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.925]        // while-condition  =>  TRUE
+[17:41:25.925]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.934]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.934]        // while-condition  =>  TRUE
+[17:41:25.934]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.934]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.934]        // while-condition  =>  TRUE
+[17:41:25.934]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.934]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.934]        // while-condition  =>  TRUE
+[17:41:25.934]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.934]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.934]        // while-condition  =>  TRUE
+[17:41:25.942]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.944]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.944]        // while-condition  =>  TRUE
+[17:41:25.944]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.944]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.944]        // while-condition  =>  TRUE
+[17:41:25.944]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.944]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.944]        // while-condition  =>  TRUE
+[17:41:25.944]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.950]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.953]        // while-condition  =>  TRUE
+[17:41:25.953]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.953]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.953]        // while-condition  =>  TRUE
+[17:41:25.953]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.953]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.953]        // while-condition  =>  TRUE
+[17:41:25.953]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.961]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.961]        // while-condition  =>  TRUE
+[17:41:25.961]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.961]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.961]        // while-condition  =>  TRUE
+[17:41:25.961]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.961]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.961]        // while-condition  =>  TRUE
+[17:41:25.961]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.961]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.961]        // while-condition  =>  TRUE
+[17:41:25.961]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.971]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.971]        // while-condition  =>  TRUE
+[17:41:25.971]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.972]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.972]        // while-condition  =>  TRUE
+[17:41:25.972]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.972]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.972]        // while-condition  =>  TRUE
+[17:41:25.972]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.977]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.977]        // while-condition  =>  TRUE
+[17:41:25.977]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.977]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.977]        // while-condition  =>  TRUE
+[17:41:25.977]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.977]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.977]        // while-condition  =>  TRUE
+[17:41:25.977]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.985]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.985]        // while-condition  =>  TRUE
+[17:41:25.985]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.985]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.985]        // while-condition  =>  TRUE
+[17:41:25.985]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.985]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.985]        // while-condition  =>  TRUE
+[17:41:25.985]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.985]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.985]        // while-condition  =>  TRUE
+[17:41:25.985]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.995]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.995]        // while-condition  =>  TRUE
+[17:41:25.995]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.995]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.995]        // while-condition  =>  TRUE
+[17:41:25.995]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:25.995]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:25.995]        // while-condition  =>  TRUE
+[17:41:26.002]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.002]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.002]        // while-condition  =>  TRUE
+[17:41:26.002]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.002]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.002]        // while-condition  =>  TRUE
+[17:41:26.002]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.002]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.002]        // while-condition  =>  TRUE
+[17:41:26.002]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.011]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.011]        // while-condition  =>  TRUE
+[17:41:26.011]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.011]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.011]        // while-condition  =>  TRUE
+[17:41:26.011]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.011]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.011]        // while-condition  =>  TRUE
+[17:41:26.019]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.019]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.019]        // while-condition  =>  TRUE
+[17:41:26.019]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.022]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.022]        // while-condition  =>  TRUE
+[17:41:26.022]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.024]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.024]        // while-condition  =>  TRUE
+[17:41:26.024]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.027]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.027]        // while-condition  =>  TRUE
+[17:41:26.027]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.028]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.028]        // while-condition  =>  TRUE
+[17:41:26.028]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.028]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.028]        // while-condition  =>  TRUE
+[17:41:26.028]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.028]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.028]        // while-condition  =>  TRUE
+[17:41:26.028]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.028]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.035]        // while-condition  =>  TRUE
+[17:41:26.035]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.035]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.035]        // while-condition  =>  TRUE
+[17:41:26.035]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.035]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.035]        // while-condition  =>  TRUE
+[17:41:26.035]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.035]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.035]        // while-condition  =>  TRUE
+[17:41:26.035]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.044]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.044]        // while-condition  =>  TRUE
+[17:41:26.044]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.046]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.046]        // while-condition  =>  TRUE
+[17:41:26.046]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.048]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.048]        // while-condition  =>  TRUE
+[17:41:26.048]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.049]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.049]        // while-condition  =>  TRUE
+[17:41:26.049]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.051]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.052]        // while-condition  =>  TRUE
+[17:41:26.052]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.054]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.054]        // while-condition  =>  TRUE
+[17:41:26.054]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.056]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.056]        // while-condition  =>  TRUE
+[17:41:26.056]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.056]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.056]        // while-condition  =>  TRUE
+[17:41:26.056]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.061]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.061]        // while-condition  =>  TRUE
+[17:41:26.061]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.061]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.061]        // while-condition  =>  TRUE
+[17:41:26.061]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.061]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.061]        // while-condition  =>  TRUE
+[17:41:26.061]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.061]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.061]        // while-condition  =>  TRUE
+[17:41:26.061]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.068]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.069]        // while-condition  =>  TRUE
+[17:41:26.069]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.069]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.069]        // while-condition  =>  TRUE
+[17:41:26.069]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.069]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.069]        // while-condition  =>  TRUE
+[17:41:26.069]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.069]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.069]        // while-condition  =>  TRUE
+[17:41:26.069]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.078]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.078]        // while-condition  =>  TRUE
+[17:41:26.078]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.080]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.080]        // while-condition  =>  TRUE
+[17:41:26.080]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.082]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.082]        // while-condition  =>  TRUE
+[17:41:26.082]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.084]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.084]        // while-condition  =>  TRUE
+[17:41:26.084]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.086]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.086]        // while-condition  =>  TRUE
+[17:41:26.086]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.087]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.087]        // while-condition  =>  TRUE
+[17:41:26.087]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.087]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.087]        // while-condition  =>  TRUE
+[17:41:26.087]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.087]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.087]        // while-condition  =>  TRUE
+[17:41:26.087]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.087]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.094]        // while-condition  =>  TRUE
+[17:41:26.094]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.095]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.095]        // while-condition  =>  TRUE
+[17:41:26.095]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.097]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.097]        // while-condition  =>  TRUE
+[17:41:26.097]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.099]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.099]        // while-condition  =>  TRUE
+[17:41:26.099]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.102]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.103]        // while-condition  =>  TRUE
+[17:41:26.103]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.104]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.104]        // while-condition  =>  TRUE
+[17:41:26.104]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.104]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.104]        // while-condition  =>  TRUE
+[17:41:26.104]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.104]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.104]        // while-condition  =>  TRUE
+[17:41:26.104]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.111]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.111]        // while-condition  =>  TRUE
+[17:41:26.111]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.113]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.113]        // while-condition  =>  TRUE
+[17:41:26.113]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.113]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.113]        // while-condition  =>  TRUE
+[17:41:26.116]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.116]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.116]        // while-condition  =>  TRUE
+[17:41:26.116]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.119]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.119]        // while-condition  =>  TRUE
+[17:41:26.119]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.121]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.121]        // while-condition  =>  TRUE
+[17:41:26.121]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.123]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.123]        // while-condition  =>  TRUE
+[17:41:26.123]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.123]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.123]        // while-condition  =>  TRUE
+[17:41:26.123]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.127]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.127]        // while-condition  =>  TRUE
+[17:41:26.127]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.128]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.128]        // while-condition  =>  TRUE
+[17:41:26.128]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.128]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.128]        // while-condition  =>  TRUE
+[17:41:26.128]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.128]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.128]        // while-condition  =>  TRUE
+[17:41:26.128]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.128]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.135]        // while-condition  =>  TRUE
+[17:41:26.135]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.137]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.137]        // while-condition  =>  TRUE
+[17:41:26.137]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.139]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.139]        // while-condition  =>  TRUE
+[17:41:26.139]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.141]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.141]        // while-condition  =>  TRUE
+[17:41:26.141]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.141]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.141]        // while-condition  =>  TRUE
+[17:41:26.141]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.145]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.145]        // while-condition  =>  TRUE
+[17:41:26.145]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.145]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.145]        // while-condition  =>  TRUE
+[17:41:26.145]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.145]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.145]        // while-condition  =>  TRUE
+[17:41:26.149]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.149]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.149]        // while-condition  =>  TRUE
+[17:41:26.151]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.153]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.153]        // while-condition  =>  TRUE
+[17:41:26.153]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.153]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.153]        // while-condition  =>  TRUE
+[17:41:26.153]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.153]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.153]        // while-condition  =>  TRUE
+[17:41:26.153]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.153]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.153]        // while-condition  =>  TRUE
+[17:41:26.153]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.161]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.161]        // while-condition  =>  TRUE
+[17:41:26.161]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.163]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.163]        // while-condition  =>  TRUE
+[17:41:26.163]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.163]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.163]        // while-condition  =>  TRUE
+[17:41:26.163]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.163]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.163]        // while-condition  =>  TRUE
+[17:41:26.163]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.170]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.170]        // while-condition  =>  TRUE
+[17:41:26.170]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.172]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.172]        // while-condition  =>  TRUE
+[17:41:26.172]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.174]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.174]        // while-condition  =>  TRUE
+[17:41:26.174]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.176]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.176]        // while-condition  =>  TRUE
+[17:41:26.176]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.177]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.177]        // while-condition  =>  TRUE
+[17:41:26.177]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.177]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.177]        // while-condition  =>  TRUE
+[17:41:26.177]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.177]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.177]        // while-condition  =>  TRUE
+[17:41:26.177]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.177]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.177]        // while-condition  =>  TRUE
+[17:41:26.177]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.186]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.186]        // while-condition  =>  TRUE
+[17:41:26.186]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.188]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.188]        // while-condition  =>  TRUE
+[17:41:26.188]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.189]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.189]        // while-condition  =>  TRUE
+[17:41:26.189]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.189]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.189]        // while-condition  =>  TRUE
+[17:41:26.189]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.194]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.194]        // while-condition  =>  TRUE
+[17:41:26.194]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.194]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.194]        // while-condition  =>  TRUE
+[17:41:26.194]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.194]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.194]        // while-condition  =>  TRUE
+[17:41:26.194]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.194]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.194]        // while-condition  =>  TRUE
+[17:41:26.194]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.202]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.202]        // while-condition  =>  TRUE
+[17:41:26.202]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.204]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.204]        // while-condition  =>  TRUE
+[17:41:26.204]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.206]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.206]        // while-condition  =>  TRUE
+[17:41:26.206]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.207]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.207]        // while-condition  =>  TRUE
+[17:41:26.207]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.207]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.210]        // while-condition  =>  TRUE
+[17:41:26.210]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.210]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.210]        // while-condition  =>  TRUE
+[17:41:26.210]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.210]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.210]        // while-condition  =>  TRUE
+[17:41:26.210]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.210]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.210]        // while-condition  =>  TRUE
+[17:41:26.210]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.210]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.218]        // while-condition  =>  TRUE
+[17:41:26.218]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.221]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.221]        // while-condition  =>  TRUE
+[17:41:26.221]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.221]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.221]        // while-condition  =>  TRUE
+[17:41:26.221]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.221]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.221]        // while-condition  =>  TRUE
+[17:41:26.221]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.227]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.227]        // while-condition  =>  TRUE
+[17:41:26.227]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.227]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.227]        // while-condition  =>  TRUE
+[17:41:26.227]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.227]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.227]        // while-condition  =>  TRUE
+[17:41:26.227]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.227]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.227]        // while-condition  =>  TRUE
+[17:41:26.227]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.227]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.235]        // while-condition  =>  TRUE
+[17:41:26.236]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.237]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.237]        // while-condition  =>  TRUE
+[17:41:26.237]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.237]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.237]        // while-condition  =>  TRUE
+[17:41:26.237]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.237]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.237]        // while-condition  =>  TRUE
+[17:41:26.237]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.244]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.244]        // while-condition  =>  TRUE
+[17:41:26.244]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.245]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.245]        // while-condition  =>  TRUE
+[17:41:26.245]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.245]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.245]        // while-condition  =>  TRUE
+[17:41:26.245]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.245]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.245]        // while-condition  =>  TRUE
+[17:41:26.245]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.252]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.252]        // while-condition  =>  TRUE
+[17:41:26.252]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.252]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.252]        // while-condition  =>  TRUE
+[17:41:26.252]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.252]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.252]        // while-condition  =>  TRUE
+[17:41:26.252]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.252]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.252]        // while-condition  =>  TRUE
+[17:41:26.252]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.260]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.261]        // while-condition  =>  TRUE
+[17:41:26.261]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.263]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.263]        // while-condition  =>  TRUE
+[17:41:26.263]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.263]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.263]        // while-condition  =>  TRUE
+[17:41:26.263]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.263]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.263]        // while-condition  =>  TRUE
+[17:41:26.263]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.270]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.270]        // while-condition  =>  TRUE
+[17:41:26.270]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.272]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.272]        // while-condition  =>  TRUE
+[17:41:26.272]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.274]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.275]        // while-condition  =>  TRUE
+[17:41:26.275]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.277]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.277]        // while-condition  =>  TRUE
+[17:41:26.277]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.279]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.279]        // while-condition  =>  TRUE
+[17:41:26.279]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.279]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.279]        // while-condition  =>  TRUE
+[17:41:26.279]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.279]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.279]        // while-condition  =>  TRUE
+[17:41:26.279]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.279]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.279]        // while-condition  =>  TRUE
+[17:41:26.279]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.287]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.287]        // while-condition  =>  TRUE
+[17:41:26.287]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.287]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.287]        // while-condition  =>  TRUE
+[17:41:26.287]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.287]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.287]        // while-condition  =>  TRUE
+[17:41:26.287]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.294]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.294]        // while-condition  =>  TRUE
+[17:41:26.294]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.295]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.296]        // while-condition  =>  TRUE
+[17:41:26.296]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.296]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.296]        // while-condition  =>  TRUE
+[17:41:26.296]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.296]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.296]        // while-condition  =>  TRUE
+[17:41:26.296]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.296]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.296]        // while-condition  =>  TRUE
+[17:41:26.303]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.303]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.303]        // while-condition  =>  TRUE
+[17:41:26.303]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.303]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.303]        // while-condition  =>  TRUE
+[17:41:26.303]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.303]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.303]        // while-condition  =>  TRUE
+[17:41:26.303]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.303]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.310]        // while-condition  =>  TRUE
+[17:41:26.310]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.312]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.312]        // while-condition  =>  TRUE
+[17:41:26.312]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.312]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.312]        // while-condition  =>  TRUE
+[17:41:26.312]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.312]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.312]        // while-condition  =>  TRUE
+[17:41:26.312]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.312]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.312]        // while-condition  =>  TRUE
+[17:41:26.312]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.319]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.319]        // while-condition  =>  TRUE
+[17:41:26.319]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.319]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.319]        // while-condition  =>  TRUE
+[17:41:26.319]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.319]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.319]        // while-condition  =>  TRUE
+[17:41:26.319]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.319]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.319]        // while-condition  =>  TRUE
+[17:41:26.319]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.328]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.328]        // while-condition  =>  TRUE
+[17:41:26.328]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.330]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.330]        // while-condition  =>  TRUE
+[17:41:26.330]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.330]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.330]        // while-condition  =>  TRUE
+[17:41:26.330]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.335]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.335]        // while-condition  =>  TRUE
+[17:41:26.335]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.335]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.335]        // while-condition  =>  TRUE
+[17:41:26.335]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.335]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.335]        // while-condition  =>  TRUE
+[17:41:26.335]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.335]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.335]        // while-condition  =>  TRUE
+[17:41:26.335]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.335]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.343]        // while-condition  =>  TRUE
+[17:41:26.343]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.345]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.345]        // while-condition  =>  TRUE
+[17:41:26.345]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.345]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.345]        // while-condition  =>  TRUE
+[17:41:26.345]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.345]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.345]        // while-condition  =>  TRUE
+[17:41:26.345]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.345]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.345]        // while-condition  =>  TRUE
+[17:41:26.345]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.353]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.353]        // while-condition  =>  TRUE
+[17:41:26.353]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.353]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.353]        // while-condition  =>  TRUE
+[17:41:26.353]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.353]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.353]        // while-condition  =>  TRUE
+[17:41:26.353]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.361]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.361]        // while-condition  =>  TRUE
+[17:41:26.361]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.361]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.361]        // while-condition  =>  TRUE
+[17:41:26.361]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.361]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.361]        // while-condition  =>  TRUE
+[17:41:26.361]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.361]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.361]        // while-condition  =>  TRUE
+[17:41:26.361]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.361]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.361]        // while-condition  =>  TRUE
+[17:41:26.361]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.370]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.370]        // while-condition  =>  TRUE
+[17:41:26.370]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.370]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.370]        // while-condition  =>  TRUE
+[17:41:26.370]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.370]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.370]        // while-condition  =>  TRUE
+[17:41:26.370]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.370]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.370]        // while-condition  =>  TRUE
+[17:41:26.370]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.378]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.378]        // while-condition  =>  TRUE
+[17:41:26.378]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.378]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.378]        // while-condition  =>  TRUE
+[17:41:26.378]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.378]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.378]        // while-condition  =>  TRUE
+[17:41:26.378]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.378]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.378]        // while-condition  =>  TRUE
+[17:41:26.386]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.386]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.386]        // while-condition  =>  TRUE
+[17:41:26.386]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.386]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.386]        // while-condition  =>  TRUE
+[17:41:26.386]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.386]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.386]        // while-condition  =>  TRUE
+[17:41:26.386]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.386]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.386]        // while-condition  =>  TRUE
+[17:41:26.386]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.395]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.395]        // while-condition  =>  TRUE
+[17:41:26.395]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.395]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.395]        // while-condition  =>  TRUE
+[17:41:26.395]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.395]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.395]        // while-condition  =>  TRUE
+[17:41:26.395]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.395]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.402]        // while-condition  =>  TRUE
+[17:41:26.402]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.405]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.405]        // while-condition  =>  TRUE
+[17:41:26.405]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.406]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.406]        // while-condition  =>  TRUE
+[17:41:26.406]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.406]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.406]        // while-condition  =>  TRUE
+[17:41:26.406]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.411]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.411]        // while-condition  =>  TRUE
+[17:41:26.411]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.412]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.412]        // while-condition  =>  TRUE
+[17:41:26.412]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.412]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.412]        // while-condition  =>  TRUE
+[17:41:26.412]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.412]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.412]        // while-condition  =>  TRUE
+[17:41:26.412]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.419]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.419]        // while-condition  =>  TRUE
+[17:41:26.419]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.419]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.419]        // while-condition  =>  TRUE
+[17:41:26.419]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.419]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.419]        // while-condition  =>  TRUE
+[17:41:26.419]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.419]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.419]        // while-condition  =>  TRUE
+[17:41:26.419]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.427]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.427]        // while-condition  =>  TRUE
+[17:41:26.427]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.430]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.430]        // while-condition  =>  TRUE
+[17:41:26.430]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.430]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.430]        // while-condition  =>  TRUE
+[17:41:26.430]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.430]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.430]        // while-condition  =>  TRUE
+[17:41:26.430]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.436]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.436]        // while-condition  =>  TRUE
+[17:41:26.436]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.436]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.436]        // while-condition  =>  TRUE
+[17:41:26.436]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.436]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.436]        // while-condition  =>  TRUE
+[17:41:26.441]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.441]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.443]        // while-condition  =>  TRUE
+[17:41:26.443]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.446]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.446]        // while-condition  =>  TRUE
+[17:41:26.446]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.446]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.446]        // while-condition  =>  TRUE
+[17:41:26.446]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.446]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.446]        // while-condition  =>  TRUE
+[17:41:26.446]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.452]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.452]        // while-condition  =>  TRUE
+[17:41:26.452]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.454]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.454]        // while-condition  =>  TRUE
+[17:41:26.454]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.454]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.454]        // while-condition  =>  TRUE
+[17:41:26.454]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.454]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.454]        // while-condition  =>  TRUE
+[17:41:26.454]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.461]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.461]        // while-condition  =>  TRUE
+[17:41:26.461]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.461]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.461]        // while-condition  =>  TRUE
+[17:41:26.461]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.461]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.461]        // while-condition  =>  TRUE
+[17:41:26.461]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.461]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.461]        // while-condition  =>  TRUE
+[17:41:26.461]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.468]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.468]        // while-condition  =>  TRUE
+[17:41:26.468]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.468]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.468]        // while-condition  =>  TRUE
+[17:41:26.468]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.468]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.468]        // while-condition  =>  TRUE
+[17:41:26.468]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.468]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.468]        // while-condition  =>  TRUE
+[17:41:26.468]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.476]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.476]        // while-condition  =>  TRUE
+[17:41:26.477]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.478]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.478]        // while-condition  =>  TRUE
+[17:41:26.478]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.480]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.480]        // while-condition  =>  TRUE
+[17:41:26.480]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.482]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.482]        // while-condition  =>  TRUE
+[17:41:26.482]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.484]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.485]        // while-condition  =>  TRUE
+[17:41:26.485]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.487]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.487]        // while-condition  =>  TRUE
+[17:41:26.487]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.487]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.487]        // while-condition  =>  TRUE
+[17:41:26.487]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.487]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.487]        // while-condition  =>  TRUE
+[17:41:26.487]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.487]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.493]        // while-condition  =>  TRUE
+[17:41:26.493]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.495]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.495]        // while-condition  =>  TRUE
+[17:41:26.495]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.497]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.497]        // while-condition  =>  TRUE
+[17:41:26.497]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.499]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.499]        // while-condition  =>  TRUE
+[17:41:26.499]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.501]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.501]        // while-condition  =>  TRUE
+[17:41:26.501]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.503]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.503]        // while-condition  =>  TRUE
+[17:41:26.503]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.504]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.504]        // while-condition  =>  TRUE
+[17:41:26.504]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.504]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.504]        // while-condition  =>  TRUE
+[17:41:26.504]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.504]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.509]        // while-condition  =>  TRUE
+[17:41:26.509]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.511]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.511]        // while-condition  =>  TRUE
+[17:41:26.511]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.512]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.513]        // while-condition  =>  TRUE
+[17:41:26.513]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.515]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.515]        // while-condition  =>  TRUE
+[17:41:26.515]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.515]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.517]        // while-condition  =>  TRUE
+[17:41:26.517]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.517]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.517]        // while-condition  =>  TRUE
+[17:41:26.517]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.517]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.517]        // while-condition  =>  TRUE
+[17:41:26.517]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.517]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.517]        // while-condition  =>  TRUE
+[17:41:26.517]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.517]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.517]        // while-condition  =>  TRUE
+[17:41:26.517]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.526]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.526]        // while-condition  =>  TRUE
+[17:41:26.526]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.526]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.526]        // while-condition  =>  TRUE
+[17:41:26.526]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.526]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.526]        // while-condition  =>  TRUE
+[17:41:26.526]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.526]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.526]        // while-condition  =>  TRUE
+[17:41:26.526]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.534]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.534]        // while-condition  =>  TRUE
+[17:41:26.534]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.534]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.534]        // while-condition  =>  TRUE
+[17:41:26.534]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.534]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.534]        // while-condition  =>  TRUE
+[17:41:26.534]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.542]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.542]        // while-condition  =>  TRUE
+[17:41:26.542]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.542]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.544]        // while-condition  =>  TRUE
+[17:41:26.544]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.546]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.546]        // while-condition  =>  TRUE
+[17:41:26.546]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.547]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.547]        // while-condition  =>  TRUE
+[17:41:26.547]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.549]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.549]        // while-condition  =>  TRUE
+[17:41:26.549]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.552]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.552]        // while-condition  =>  TRUE
+[17:41:26.552]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.553]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.553]        // while-condition  =>  TRUE
+[17:41:26.553]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.553]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.553]        // while-condition  =>  TRUE
+[17:41:26.553]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.553]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.553]        // while-condition  =>  TRUE
+[17:41:26.553]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.560]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.560]        // while-condition  =>  TRUE
+[17:41:26.560]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.561]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.561]        // while-condition  =>  TRUE
+[17:41:26.561]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.561]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.561]        // while-condition  =>  TRUE
+[17:41:26.561]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.561]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.566]        // while-condition  =>  TRUE
+[17:41:26.566]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.567]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.567]        // while-condition  =>  TRUE
+[17:41:26.567]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.569]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.569]        // while-condition  =>  TRUE
+[17:41:26.577]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.580]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.580]        // while-condition  =>  TRUE
+[17:41:26.580]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.581]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.583]        // while-condition  =>  TRUE
+[17:41:26.583]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.587]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.587]        // while-condition  =>  TRUE
+[17:41:26.591]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.591]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.591]        // while-condition  =>  TRUE
+[17:41:26.591]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.591]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.591]        // while-condition  =>  TRUE
+[17:41:26.591]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.591]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.591]        // while-condition  =>  TRUE
+[17:41:26.591]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.600]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.600]        // while-condition  =>  TRUE
+[17:41:26.600]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.600]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.600]        // while-condition  =>  TRUE
+[17:41:26.600]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.600]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.600]        // while-condition  =>  TRUE
+[17:41:26.600]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.608]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.608]        // while-condition  =>  TRUE
+[17:41:26.608]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.609]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.609]        // while-condition  =>  TRUE
+[17:41:26.609]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.611]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.611]        // while-condition  =>  TRUE
+[17:41:26.611]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.611]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.611]        // while-condition  =>  TRUE
+[17:41:26.611]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.611]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.616]        // while-condition  =>  TRUE
+[17:41:26.616]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.616]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.616]        // while-condition  =>  TRUE
+[17:41:26.616]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.619]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.619]        // while-condition  =>  TRUE
+[17:41:26.619]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.619]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.619]        // while-condition  =>  TRUE
+[17:41:26.619]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.619]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.624]        // while-condition  =>  TRUE
+[17:41:26.624]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.626]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.626]        // while-condition  =>  TRUE
+[17:41:26.626]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.628]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.628]        // while-condition  =>  TRUE
+[17:41:26.628]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.628]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.628]        // while-condition  =>  TRUE
+[17:41:26.628]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.628]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.628]        // while-condition  =>  TRUE
+[17:41:26.628]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.634]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.634]        // while-condition  =>  TRUE
+[17:41:26.634]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.636]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.636]        // while-condition  =>  TRUE
+[17:41:26.636]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.636]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.636]        // while-condition  =>  TRUE
+[17:41:26.636]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.636]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.636]        // while-condition  =>  TRUE
+[17:41:26.636]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.642]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.642]        // while-condition  =>  TRUE
+[17:41:26.642]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.644]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.644]        // while-condition  =>  TRUE
+[17:41:26.644]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.646]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.646]        // while-condition  =>  TRUE
+[17:41:26.646]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.647]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.648]        // while-condition  =>  TRUE
+[17:41:26.648]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.650]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.650]        // while-condition  =>  TRUE
+[17:41:26.650]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.650]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.650]        // while-condition  =>  TRUE
+[17:41:26.650]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.650]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.650]        // while-condition  =>  TRUE
+[17:41:26.650]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.650]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.650]        // while-condition  =>  TRUE
+[17:41:26.650]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.658]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.658]        // while-condition  =>  TRUE
+[17:41:26.658]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.658]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.658]        // while-condition  =>  TRUE
+[17:41:26.658]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.658]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.658]        // while-condition  =>  TRUE
+[17:41:26.658]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.658]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.658]        // while-condition  =>  TRUE
+[17:41:26.658]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.666]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.666]        // while-condition  =>  TRUE
+[17:41:26.666]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.668]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.669]        // while-condition  =>  TRUE
+[17:41:26.669]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.669]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.669]        // while-condition  =>  TRUE
+[17:41:26.669]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.669]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.669]        // while-condition  =>  TRUE
+[17:41:26.669]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.674]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.674]        // while-condition  =>  TRUE
+[17:41:26.674]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.677]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.677]        // while-condition  =>  TRUE
+[17:41:26.677]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.677]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.677]        // while-condition  =>  TRUE
+[17:41:26.677]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.677]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.677]        // while-condition  =>  TRUE
+[17:41:26.677]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.682]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.682]        // while-condition  =>  TRUE
+[17:41:26.682]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.682]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.682]        // while-condition  =>  TRUE
+[17:41:26.682]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.687]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.687]        // while-condition  =>  TRUE
+[17:41:26.687]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.687]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.690]        // while-condition  =>  TRUE
+[17:41:26.690]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.691]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.691]        // while-condition  =>  TRUE
+[17:41:26.691]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.691]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.691]        // while-condition  =>  TRUE
+[17:41:26.691]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.691]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.691]        // while-condition  =>  TRUE
+[17:41:26.691]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.691]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.691]        // while-condition  =>  TRUE
+[17:41:26.691]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.700]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.700]        // while-condition  =>  TRUE
+[17:41:26.700]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.702]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.702]        // while-condition  =>  TRUE
+[17:41:26.702]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.703]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.703]        // while-condition  =>  TRUE
+[17:41:26.703]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.707]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.707]        // while-condition  =>  TRUE
+[17:41:26.707]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.707]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.707]        // while-condition  =>  TRUE
+[17:41:26.707]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.707]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.707]        // while-condition  =>  TRUE
+[17:41:26.707]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.707]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.707]        // while-condition  =>  TRUE
+[17:41:26.707]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.715]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.715]        // while-condition  =>  TRUE
+[17:41:26.715]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.717]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.717]        // while-condition  =>  TRUE
+[17:41:26.717]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.719]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.720]        // while-condition  =>  TRUE
+[17:41:26.720]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.721]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.721]        // while-condition  =>  TRUE
+[17:41:26.721]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.723]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.723]        // while-condition  =>  TRUE
+[17:41:26.723]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.725]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.725]        // while-condition  =>  TRUE
+[17:41:26.725]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.727]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.727]        // while-condition  =>  TRUE
+[17:41:26.727]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.727]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.727]        // while-condition  =>  TRUE
+[17:41:26.727]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.732]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.732]        // while-condition  =>  TRUE
+[17:41:26.732]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.734]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.734]        // while-condition  =>  TRUE
+[17:41:26.734]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.735]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.735]        // while-condition  =>  TRUE
+[17:41:26.735]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.735]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.735]        // while-condition  =>  TRUE
+[17:41:26.735]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.740]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.740]        // while-condition  =>  TRUE
+[17:41:26.740]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.740]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.742]        // while-condition  =>  TRUE
+[17:41:26.742]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.742]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.742]        // while-condition  =>  TRUE
+[17:41:26.742]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.742]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.742]        // while-condition  =>  TRUE
+[17:41:26.742]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.748]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.748]        // while-condition  =>  TRUE
+[17:41:26.748]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.750]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.750]        // while-condition  =>  TRUE
+[17:41:26.750]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.752]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.752]        // while-condition  =>  TRUE
+[17:41:26.752]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.752]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.752]        // while-condition  =>  TRUE
+[17:41:26.752]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.756]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.756]        // while-condition  =>  TRUE
+[17:41:26.756]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.758]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.758]        // while-condition  =>  TRUE
+[17:41:26.758]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.758]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.758]        // while-condition  =>  TRUE
+[17:41:26.758]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.758]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.758]        // while-condition  =>  TRUE
+[17:41:26.758]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.758]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.764]        // while-condition  =>  TRUE
+[17:41:26.764]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.766]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.766]        // while-condition  =>  TRUE
+[17:41:26.766]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.766]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.766]        // while-condition  =>  TRUE
+[17:41:26.766]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.766]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.766]        // while-condition  =>  TRUE
+[17:41:26.766]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.766]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.766]        // while-condition  =>  TRUE
+[17:41:26.766]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.773]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.773]        // while-condition  =>  TRUE
+[17:41:26.773]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.773]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.773]        // while-condition  =>  TRUE
+[17:41:26.773]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.773]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.773]        // while-condition  =>  TRUE
+[17:41:26.773]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.773]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.773]        // while-condition  =>  TRUE
+[17:41:26.773]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.781]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.781]        // while-condition  =>  TRUE
+[17:41:26.781]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.781]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.781]        // while-condition  =>  TRUE
+[17:41:26.781]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.781]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.781]        // while-condition  =>  TRUE
+[17:41:26.781]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.781]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.781]        // while-condition  =>  TRUE
+[17:41:26.781]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.790]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.790]        // while-condition  =>  TRUE
+[17:41:26.790]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.790]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.790]        // while-condition  =>  TRUE
+[17:41:26.790]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.790]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.790]        // while-condition  =>  TRUE
+[17:41:26.790]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.795]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.795]        // while-condition  =>  TRUE
+[17:41:26.795]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.797]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.797]        // while-condition  =>  TRUE
+[17:41:26.797]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.797]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.797]        // while-condition  =>  TRUE
+[17:41:26.797]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.797]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.797]        // while-condition  =>  TRUE
+[17:41:26.797]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.797]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.797]        // while-condition  =>  TRUE
+[17:41:26.797]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.806]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.806]        // while-condition  =>  TRUE
+[17:41:26.806]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.807]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.807]        // while-condition  =>  TRUE
+[17:41:26.807]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.807]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.807]        // while-condition  =>  TRUE
+[17:41:26.807]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.811]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.811]        // while-condition  =>  TRUE
+[17:41:26.811]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.814]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.814]        // while-condition  =>  TRUE
+[17:41:26.814]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.814]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.814]        // while-condition  =>  TRUE
+[17:41:26.814]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.814]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.814]        // while-condition  =>  TRUE
+[17:41:26.814]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.814]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.814]        // while-condition  =>  TRUE
+[17:41:26.814]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.822]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.822]        // while-condition  =>  TRUE
+[17:41:26.822]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.823]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.823]        // while-condition  =>  TRUE
+[17:41:26.823]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.825]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.826]        // while-condition  =>  TRUE
+[17:41:26.826]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.827]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.827]        // while-condition  =>  TRUE
+[17:41:26.827]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.830]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.830]        // while-condition  =>  TRUE
+[17:41:26.830]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.830]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.830]        // while-condition  =>  TRUE
+[17:41:26.830]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.830]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.830]        // while-condition  =>  TRUE
+[17:41:26.830]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.830]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.830]        // while-condition  =>  TRUE
+[17:41:26.830]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.830]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.838]        // while-condition  =>  TRUE
+[17:41:26.838]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.838]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.840]        // while-condition  =>  TRUE
+[17:41:26.840]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.842]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.842]        // while-condition  =>  TRUE
+[17:41:26.842]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.844]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.844]        // while-condition  =>  TRUE
+[17:41:26.844]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.846]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.846]        // while-condition  =>  TRUE
+[17:41:26.846]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.848]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.848]        // while-condition  =>  TRUE
+[17:41:26.848]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.848]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.848]        // while-condition  =>  TRUE
+[17:41:26.848]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.848]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.848]        // while-condition  =>  TRUE
+[17:41:26.848]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.848]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.848]        // while-condition  =>  TRUE
+[17:41:26.848]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.855]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.855]        // while-condition  =>  TRUE
+[17:41:26.855]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.857]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.857]        // while-condition  =>  TRUE
+[17:41:26.857]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.859]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.859]        // while-condition  =>  TRUE
+[17:41:26.859]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.862]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.862]        // while-condition  =>  TRUE
+[17:41:26.862]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.862]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.862]        // while-condition  =>  TRUE
+[17:41:26.862]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.862]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.866]        // while-condition  =>  TRUE
+[17:41:26.866]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.866]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.868]        // while-condition  =>  TRUE
+[17:41:26.868]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.868]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.868]        // while-condition  =>  TRUE
+[17:41:26.868]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.871]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.871]        // while-condition  =>  TRUE
+[17:41:26.871]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.871]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.871]        // while-condition  =>  TRUE
+[17:41:26.871]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.876]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.876]        // while-condition  =>  TRUE
+[17:41:26.876]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.876]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.876]        // while-condition  =>  TRUE
+[17:41:26.876]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.880]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.880]        // while-condition  =>  TRUE
+[17:41:26.880]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.880]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.880]        // while-condition  =>  TRUE
+[17:41:26.880]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.880]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.880]        // while-condition  =>  TRUE
+[17:41:26.880]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.880]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.880]        // while-condition  =>  TRUE
+[17:41:26.880]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.887]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.887]        // while-condition  =>  TRUE
+[17:41:26.888]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.890]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.890]        // while-condition  =>  TRUE
+[17:41:26.890]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.892]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.892]        // while-condition  =>  TRUE
+[17:41:26.892]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.892]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.892]        // while-condition  =>  TRUE
+[17:41:26.892]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.896]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.896]        // while-condition  =>  TRUE
+[17:41:26.896]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.898]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.898]        // while-condition  =>  TRUE
+[17:41:26.898]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.900]          // -> [ReadDP(0x00000004) => 0x50000040]   (__dp=0x00000000)
+[17:41:26.900]        // while-condition  =>  TRUE
+[17:41:26.900]        // while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"  (timeout="1000000")
+[17:41:26.900]        // while  =>  TIMEOUT
+[17:41:26.900]        // end while "(ReadDP(DP_CTRL_STAT) & 0xA0000000) != 0xA0000000"
+[17:41:26.900]      </control>
+[17:41:26.900]      <control if="(__protocol & 0xFFFF) == 1" while="" timeout="0" info="">
+[17:41:26.900]        // if-block "(__protocol & 0xFFFF) == 1"
+[17:41:26.900]          // =>  FALSE
+[17:41:26.900]        // skip if-block "(__protocol & 0xFFFF) == 1"
+[17:41:26.900]      </control>
+[17:41:26.900]      <control if="(__protocol & 0xFFFF) == 2" while="" timeout="0" info="">
+[17:41:26.900]        // if-block "(__protocol & 0xFFFF) == 2"
+[17:41:26.900]          // =>  TRUE
+[17:41:26.900]        <block atomic="false" info="">
+[17:41:26.900]          Message(0, "executing SWD power up");
+[17:41:26.900]          WriteDP(DP_CTRL_STAT, 0x50000F00);
+[17:41:26.903]            // -> [WriteDP(0x00000004, 0x50000F00)]   (__dp=0x00000000)
+[17:41:26.903]          WriteDP(SW_DP_ABORT, 0x0000001E);
+[17:41:26.903]            // -> [WriteDP(0x00000000, 0x0000001E)]   (__dp=0x00000000)
+[17:41:26.903]        </block>
+[17:41:26.903]        // end if-block "(__protocol & 0xFFFF) == 2"
+[17:41:26.903]      </control>
+[17:41:26.903]      // end if-block "powered_down"
+[17:41:26.903]    </control>
+[17:41:26.903]    <block atomic="false" info="">
+[17:41:26.903]      __var DEBUG_PORT_VAL    = 0;
+[17:41:26.903]        // -> [DEBUG_PORT_VAL <= 0x00000000]
+[17:41:26.903]      __var ACCESS_POINT_VAL  = 0;
+[17:41:26.903]        // -> [ACCESS_POINT_VAL <= 0x00000000]
+[17:41:26.903]      __ap = 1; 
+[17:41:26.903]        // -> [__ap <= 0x00000001]
+[17:41:26.903]      WriteAP(0x0C, 0x04); //lets use the mini pwr-ap as backup
+[17:41:26.920]  
+[17:41:26.920]  !!! E310 : Debug access failed - cannot write value 0x00000004 to AP register 0x0000000C (AP '0x00000001'))
+[17:41:26.920]  
+[17:41:26.921]        // -> [WriteAP(0x0000000C, 0x00000004)]   (__dp=0x00000000, __ap=0x00000001)
+[17:41:26.921]    </block>
+[17:41:26.921]  </sequence>
+[17:41:26.921]  
