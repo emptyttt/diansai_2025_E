@@ -8,4 +8,5 @@ void Interaction(void);
 void Display(void); 
 extern int32_t B_KP,B_KD;
 extern uint8_t Car_Move_Flag;
+extern uint8_t Circle_Count;  // 圈数设定变量，范围1-5
 #endif

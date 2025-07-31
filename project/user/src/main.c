@@ -44,9 +44,7 @@
 // 本例程是开源库空工程 可用作移植或者测试各类内外设
 
 // **************************** 代码区域 ****************************
-// 声明外部变量，PID参数
-extern int32_t B_KP;
-extern int32_t B_KD;
+// 声明外部变量，PID参数 - 已在key.h中声明
 
 #define initialsp 20  // 修改基础速度为30，在电机范围-100到100内
 #define IPS200_TYPE     (IPS200_TYPE_SPI) 
@@ -80,11 +78,10 @@ int main (void)
     ips200_set_color(RGB565_RED, RGB565_BLACK);
     ips200_init(IPS200_TYPE);
 	
-	ips200_show_string(0,16*2,"pout:");
-	ips200_show_string(0,16*3,"pser:");
-	ips200_show_string(0,16*4,"Car_Move_Flag: ");
-	ips200_show_string(0,16*5,"Int_Count: ");  // 显示中断计数
-    ips200_show_string(0,16*6,"Cicle_Count: ");  // 显示中断计数
+	ips200_show_string(0,16*3,"pout:");
+	ips200_show_string(0,16*4,"pser:");
+	ips200_show_string(0,16*5,"Car_Move_Flag: ");
+	ips200_show_string(0,16*6,"Int_Count: ");  // 显示中断计数
 
 	//Motor_SetSpeed(30,30);  // 修改为合理的速度值，在-100到100范围内
 	
@@ -94,11 +91,10 @@ int main (void)
     {
         Display();
 		Interaction();
-		ips200_show_int(60,16*2,steering_output,5);
-		ips200_show_int(60,16*3,position_error,5);
-		ips200_show_int(120,16*4,Car_Move_Flag,2);
-		ips200_show_int(90,16*5,interrupt_count,6);  // 显示中断计数，用于验证中断正常工作
-
+		ips200_show_int(60,16*3,steering_output,5);
+		ips200_show_int(60,16*4,position_error,5);
+		ips200_show_int(120,16*5,Car_Move_Flag,2);
+		ips200_show_int(90,16*6,interrupt_count,6);  // 显示中断计数，用于验证中断正常工作
         // 此处编写需要循环执行的代码 
     }
 }
@@ -112,11 +108,11 @@ int main (void)
 //-------------------------------------------------------------------------------------------------------------------
 void pit_handler (uint32 state, void *ptr)
 {
-    interrupt_count++;  // 中断计数，用于调试验证中断正常工作
-    
     // 在中断中执行电机PID控制，保证实时性
     if (Car_Move_Flag) {  // 只有在发车标志为1时才执行控制逻辑
         
+        interrupt_count++;  // 中断计数，用于调试验证中断正常工作
+
         // 获取红外传感器数据，计算位置偏差
         Infrared_BitGet();
         
@@ -137,6 +133,14 @@ void pit_handler (uint32 state, void *ptr)
 
         // 设置电机速度
         Motor_SetSpeed(left_duty, right_duty);
+
+        // 圈数控制逻辑：一圈约17秒，10ms中断周期，1700次中断 = 1圈
+        if(interrupt_count >= 1650 * Circle_Count) {
+            Car_Move_Flag = 0; // 停止发车
+            Motor_SetSpeed(0, 0); // 立即停止电机
+            interrupt_count = 0; // 重置计数器
+        }
+
     }
     else {
         // 如果没有发车，停止电机

@@ -7,8 +7,9 @@ uint8_t Mode = 0;
 
 int32_t B_KP = 12, B_KD = 30;  // 降低PID参数，减少抖动
 uint8_t Car_Move_Flag = 0;
+uint8_t Circle_Count = 1;  // 圈数设定，默认1圈，范围1-5
 
-char AP_Str[10],AD_Str[10];
+char AP_Str[10],AD_Str[10],Circle_Count_Str[10];
 
 /**10
   * 函    数：按键初始化
@@ -66,13 +67,7 @@ uint8_t Key_GetNum(void)
 	    system_delay_ms(20);											//延时消抖
 		KeyNum = 4;												//置键码为4
 	}
-	if (gpio_get_level(A13) == 0)			//读PA13输入寄存器的状态，如果为0，则代表按键5按下
-	{
-		system_delay_ms(20);											//延时消抖
-		while (gpio_get_level(A13) == 0);							//等待按键松手
-	    system_delay_ms(20);											//延时消抖
-		KeyNum = 5;												//置键码为5
-	}
+	
 	return KeyNum;			//返回键码值，如果没有按键按下，所有if都不成立，则键码为默认值0
 }
 
@@ -84,6 +79,7 @@ static void Add_Fun(void)
     {
         case 0:B_KP+=1;break;
         case 1:B_KD+=1;break;
+        case 2:if(++Circle_Count>5) Circle_Count = 5;break;  // 圈数最大5圈
         default:break;
     }
 }
@@ -94,13 +90,14 @@ static void Sub_Fun(void)
     {
         case 0:B_KP-=1;break;
         case 1:B_KD-=1;break;
+        case 2:if(--Circle_Count<1) Circle_Count = 1;break;  // 圈数最小1圈
         default:break;
     }
 }
 
 static void Mode_Fun(void)
 {
-	if(++Mode>1)Mode = 0;  // 回到2个模式：KP, KD
+	if(++Mode>2)Mode = 0;  // 3个模式：KP, KD, Circle_Count
 }
 
 static void Start_Fun(void)
@@ -111,15 +108,18 @@ void Display(void)
 {
 	switch(Mode)
 	{
-		case 0:ips200_show_string(0,0,"->");ips200_show_string(0,16,"  ");break;
-		case 1:ips200_show_string(0,16,"->");ips200_show_string(0,0,"  ");break;
+		case 0:ips200_show_string(0,0,"->");ips200_show_string(0,16,"  ");ips200_show_string(0,32,"  ");break;
+		case 1:ips200_show_string(0,16,"->");ips200_show_string(0,0,"  ");ips200_show_string(0,32,"  ");break;
+		case 2:ips200_show_string(0,32,"->");ips200_show_string(0,0,"  ");ips200_show_string(0,16,"  ");break;
 		default:break;
 	}
 
 	sprintf(AP_Str,"AP:%d",B_KP);
 	sprintf(AD_Str,"AD:%d",B_KD);
+	sprintf(Circle_Count_Str,"C:%1d",Circle_Count);
 	ips200_show_string (20,16*0,AP_Str);
 	ips200_show_string (20,16*1,AD_Str);
+	ips200_show_string (20,16*2,Circle_Count_Str);
 }
 void Interaction(void)
 {
@@ -128,7 +128,6 @@ void Interaction(void)
     else if(KEY_NUM == 2) Mode_Fun();
     else if(KEY_NUM ==3) Add_Fun();
     else if(KEY_NUM ==4) Sub_Fun();
-    else if(KEY_NUM ==5) Reset_Fun();
     KEY_NUM = 0;
 }
 
